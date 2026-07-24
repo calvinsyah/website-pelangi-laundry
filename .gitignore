@@ -25,3 +25,6 @@ npm-debug.log*
 graphify-out/
 .astro/
 .claude/
+.agents/
+CLAUDE.md
+skills-lock.json
