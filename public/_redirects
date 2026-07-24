@@ -1,0 +1,20 @@
+# SPA route rewrites for direct visits and browser refreshes.
+/tentang/ /tentang 301
+/layanan/ /layanan 301
+/klien/ /klien 301
+/kontak/ /kontak 301
+/en/ /en 301
+/en/about/ /en/about 301
+/en/services/ /en/services 301
+/en/clients/ /en/clients 301
+/en/contact/ /en/contact 301
+
+/tentang /index.html 200
+/layanan /index.html 200
+/klien /index.html 200
+/kontak /index.html 200
+/en /index.html 200
+/en/about /index.html 200
+/en/services /index.html 200
+/en/clients /index.html 200
+/en/contact /index.html 200

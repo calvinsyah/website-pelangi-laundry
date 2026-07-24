@@ -1,0 +1,194 @@
+{
+  "communities": {
+    "0": [
+      "agents_skills_superpowers_pi_extensions_superpowers_superpowerspiextension"
+    ],
+    "1": [
+      "agents_skills_superpowers_skills_systematic_debugging_condition_based_waiting_example_waitforevent"
+    ],
+    "2": [
+      "agents_skills_superpowers_skills_systematic_debugging_condition_based_waiting_example_waitforeventcount"
+    ],
+    "3": [
+      "agents_skills_superpowers_skills_systematic_debugging_condition_based_waiting_example_waitforeventmatch"
+    ],
+    "4": [
+      "agents_skills_systematic_debugging_condition_based_waiting_example_waitforevent"
+    ],
+    "5": [
+      "agents_skills_systematic_debugging_condition_based_waiting_example_waitforeventcount"
+    ],
+    "6": [
+      "agents_skills_systematic_debugging_condition_based_waiting_example_waitforeventmatch"
+    ],
+    "7": [
+      "astro_content_d_collectionentry"
+    ],
+    "8": [
+      "astro_content_d_collectionkey"
+    ],
+    "9": [
+      "astro_content_d_contentconfig"
+    ],
+    "10": [
+      "astro_content_d_livecontentconfig"
+    ],
+    "11": [
+      "astro_content_d_referencedataentry"
+    ],
+    "12": [
+      "astro_content_d_referenceliveentry"
+    ],
+    "13": [
+      "astro_content_d_renderedcontent"
+    ],
+    "14": [
+      "astro_content_d_renderresult"
+    ],
+    "15": [
+      "src_components_animatedcounter_animatedcounter"
+    ],
+    "16": [
+      "src_components_revealinit_revealinit"
+    ],
+    "17": [
+      "src_components_signaturecapabilities_signaturecapabilities"
+    ],
+    "18": [
+      "src_components_trustband_trustband"
+    ],
+    "19": [
+      "src_components_ui_section"
+    ],
+    "20": [
+      "src_components_visionmission_visionmission"
+    ],
+    "21": [
+      "src_data_content_copy"
+    ],
+    "22": [
+      "src_data_content_lang"
+    ],
+    "23": [
+      "src_data_content_pathfor"
+    ],
+    "24": [
+      "src_data_content_switchlangpath"
+    ],
+    "25": [
+      "src_data_content_walink"
+    ],
+    "26": [
+      "src_data_problemsolutions_getproblems"
+    ],
+    "27": [
+      "src_data_problemsolutions_problemsolution"
+    ],
+    "28": [
+      "src_data_problemsolutions_segment"
+    ],
+    "29": [
+      "src_hooks_usereveal_usereveal"
+    ],
+    "30": [
+      "src_hooks_useseo_useseo"
+    ],
+    "31": [
+      "src_utils_cn_cn"
+    ]
+  },
+  "cohesion": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0,
+    "6": 1.0,
+    "7": 1.0,
+    "8": 1.0,
+    "9": 1.0,
+    "10": 1.0,
+    "11": 1.0,
+    "12": 1.0,
+    "13": 1.0,
+    "14": 1.0,
+    "15": 1.0,
+    "16": 1.0,
+    "17": 1.0,
+    "18": 1.0,
+    "19": 1.0,
+    "20": 1.0,
+    "21": 1.0,
+    "22": 1.0,
+    "23": 1.0,
+    "24": 1.0,
+    "25": 1.0,
+    "26": 1.0,
+    "27": 1.0,
+    "28": 1.0,
+    "29": 1.0,
+    "30": 1.0,
+    "31": 1.0
+  },
+  "gods": [
+    {
+      "id": "agents_skills_superpowers_pi_extensions_superpowers_superpowerspiextension",
+      "label": "superpowersPiExtension",
+      "degree": 0
+    },
+    {
+      "id": "agents_skills_superpowers_skills_systematic_debugging_condition_based_waiting_example_waitforevent",
+      "label": "waitForEvent",
+      "degree": 0
+    },
+    {
+      "id": "agents_skills_superpowers_skills_systematic_debugging_condition_based_waiting_example_waitforeventcount",
+      "label": "waitForEventCount",
+      "degree": 0
+    },
+    {
+      "id": "agents_skills_superpowers_skills_systematic_debugging_condition_based_waiting_example_waitforeventmatch",
+      "label": "waitForEventMatch",
+      "degree": 0
+    },
+    {
+      "id": "agents_skills_systematic_debugging_condition_based_waiting_example_waitforevent",
+      "label": "waitForEvent",
+      "degree": 0
+    },
+    {
+      "id": "agents_skills_systematic_debugging_condition_based_waiting_example_waitforeventcount",
+      "label": "waitForEventCount",
+      "degree": 0
+    },
+    {
+      "id": "agents_skills_systematic_debugging_condition_based_waiting_example_waitforeventmatch",
+      "label": "waitForEventMatch",
+      "degree": 0
+    },
+    {
+      "id": "astro_content_d_renderresult",
+      "label": "RenderResult",
+      "degree": 0
+    },
+    {
+      "id": "astro_content_d_renderedcontent",
+      "label": "RenderedContent",
+      "degree": 0
+    },
+    {
+      "id": "astro_content_d_collectionkey",
+      "label": "CollectionKey",
+      "degree": 0
+    }
+  ],
+  "surprises": [],
+  "questions": [
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `superpowersPiExtension`, `waitForEvent`, `waitForEventCount` to the rest of the system?",
+      "why": "32 weakly-connected nodes found - possible documentation gaps or missing edges."
+    }
+  ]
+}

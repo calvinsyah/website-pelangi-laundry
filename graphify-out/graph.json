@@ -1,0 +1,329 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "superpowersPiExtension",
+      "file_type": "code",
+      "source_file": ".agents/skills/superpowers/.pi/extensions/superpowers.ts",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "agents_skills_superpowers_pi_extensions_superpowers_superpowerspiextension",
+      "community": 0,
+      "norm_label": "superpowerspiextension"
+    },
+    {
+      "label": "waitForEvent",
+      "file_type": "code",
+      "source_file": ".agents/skills/superpowers/skills/systematic-debugging/condition-based-waiting-example.ts",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "agents_skills_superpowers_skills_systematic_debugging_condition_based_waiting_example_waitforevent",
+      "community": 1,
+      "norm_label": "waitforevent"
+    },
+    {
+      "label": "waitForEventCount",
+      "file_type": "code",
+      "source_file": ".agents/skills/superpowers/skills/systematic-debugging/condition-based-waiting-example.ts",
+      "source_location": "L60",
+      "_origin": "ast",
+      "id": "agents_skills_superpowers_skills_systematic_debugging_condition_based_waiting_example_waitforeventcount",
+      "community": 2,
+      "norm_label": "waitforeventcount"
+    },
+    {
+      "label": "waitForEventMatch",
+      "file_type": "code",
+      "source_file": ".agents/skills/superpowers/skills/systematic-debugging/condition-based-waiting-example.ts",
+      "source_location": "L111",
+      "_origin": "ast",
+      "id": "agents_skills_superpowers_skills_systematic_debugging_condition_based_waiting_example_waitforeventmatch",
+      "community": 3,
+      "norm_label": "waitforeventmatch"
+    },
+    {
+      "label": "waitForEvent",
+      "file_type": "code",
+      "source_file": ".agents/skills/systematic-debugging/condition-based-waiting-example.ts",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "agents_skills_systematic_debugging_condition_based_waiting_example_waitforevent",
+      "community": 4,
+      "norm_label": "waitforevent"
+    },
+    {
+      "label": "waitForEventCount",
+      "file_type": "code",
+      "source_file": ".agents/skills/systematic-debugging/condition-based-waiting-example.ts",
+      "source_location": "L60",
+      "_origin": "ast",
+      "id": "agents_skills_systematic_debugging_condition_based_waiting_example_waitforeventcount",
+      "community": 5,
+      "norm_label": "waitforeventcount"
+    },
+    {
+      "label": "waitForEventMatch",
+      "file_type": "code",
+      "source_file": ".agents/skills/systematic-debugging/condition-based-waiting-example.ts",
+      "source_location": "L111",
+      "_origin": "ast",
+      "id": "agents_skills_systematic_debugging_condition_based_waiting_example_waitforeventmatch",
+      "community": 6,
+      "norm_label": "waitforeventmatch"
+    },
+    {
+      "label": "RenderResult",
+      "file_type": "code",
+      "source_file": ".astro/content.d.ts",
+      "source_location": "L2",
+      "_origin": "ast",
+      "id": "astro_content_d_renderresult",
+      "community": 14,
+      "norm_label": "renderresult"
+    },
+    {
+      "label": "RenderedContent",
+      "file_type": "code",
+      "source_file": ".astro/content.d.ts",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "astro_content_d_renderedcontent",
+      "community": 13,
+      "norm_label": "renderedcontent"
+    },
+    {
+      "label": "CollectionKey",
+      "file_type": "code",
+      "source_file": ".astro/content.d.ts",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "astro_content_d_collectionkey",
+      "community": 8,
+      "norm_label": "collectionkey"
+    },
+    {
+      "label": "CollectionEntry",
+      "file_type": "code",
+      "source_file": ".astro/content.d.ts",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "astro_content_d_collectionentry",
+      "community": 7,
+      "norm_label": "collectionentry"
+    },
+    {
+      "label": "ReferenceDataEntry",
+      "file_type": "code",
+      "source_file": ".astro/content.d.ts",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "astro_content_d_referencedataentry",
+      "community": 11,
+      "norm_label": "referencedataentry"
+    },
+    {
+      "label": "ReferenceLiveEntry",
+      "file_type": "code",
+      "source_file": ".astro/content.d.ts",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "astro_content_d_referenceliveentry",
+      "community": 12,
+      "norm_label": "referenceliveentry"
+    },
+    {
+      "label": "ContentConfig",
+      "file_type": "code",
+      "source_file": ".astro/content.d.ts",
+      "source_location": "L157",
+      "_origin": "ast",
+      "id": "astro_content_d_contentconfig",
+      "community": 9,
+      "norm_label": "contentconfig"
+    },
+    {
+      "label": "LiveContentConfig",
+      "file_type": "code",
+      "source_file": ".astro/content.d.ts",
+      "source_location": "L158",
+      "_origin": "ast",
+      "id": "astro_content_d_livecontentconfig",
+      "community": 10,
+      "norm_label": "livecontentconfig"
+    },
+    {
+      "label": "AnimatedCounter",
+      "file_type": "code",
+      "source_file": "src/components/AnimatedCounter.tsx",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "src_components_animatedcounter_animatedcounter",
+      "community": 15,
+      "norm_label": "animatedcounter"
+    },
+    {
+      "label": "RevealInit",
+      "file_type": "code",
+      "source_file": "src/components/RevealInit.tsx",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "src_components_revealinit_revealinit",
+      "community": 16,
+      "norm_label": "revealinit"
+    },
+    {
+      "label": "SignatureCapabilities",
+      "file_type": "code",
+      "source_file": "src/components/SignatureCapabilities.tsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "src_components_signaturecapabilities_signaturecapabilities",
+      "community": 17,
+      "norm_label": "signaturecapabilities"
+    },
+    {
+      "label": "TrustBand",
+      "file_type": "code",
+      "source_file": "src/components/TrustBand.tsx",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "src_components_trustband_trustband",
+      "community": 18,
+      "norm_label": "trustband"
+    },
+    {
+      "label": "VisionMission",
+      "file_type": "code",
+      "source_file": "src/components/VisionMission.tsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "src_components_visionmission_visionmission",
+      "community": 20,
+      "norm_label": "visionmission"
+    },
+    {
+      "label": "Section",
+      "file_type": "code",
+      "source_file": "src/components/ui.tsx",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "src_components_ui_section",
+      "community": 19,
+      "norm_label": "section"
+    },
+    {
+      "label": "Lang",
+      "file_type": "code",
+      "source_file": "src/data/content.ts",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "src_data_content_lang",
+      "community": 22,
+      "norm_label": "lang"
+    },
+    {
+      "label": "Copy",
+      "file_type": "code",
+      "source_file": "src/data/content.ts",
+      "source_location": "L910",
+      "_origin": "ast",
+      "id": "src_data_content_copy",
+      "community": 21,
+      "norm_label": "copy"
+    },
+    {
+      "label": "waLink",
+      "file_type": "code",
+      "source_file": "src/data/content.ts",
+      "source_location": "L912",
+      "_origin": "ast",
+      "id": "src_data_content_walink",
+      "community": 25,
+      "norm_label": "walink"
+    },
+    {
+      "label": "pathFor",
+      "file_type": "code",
+      "source_file": "src/data/content.ts",
+      "source_location": "L916",
+      "_origin": "ast",
+      "id": "src_data_content_pathfor",
+      "community": 23,
+      "norm_label": "pathfor"
+    },
+    {
+      "label": "switchLangPath",
+      "file_type": "code",
+      "source_file": "src/data/content.ts",
+      "source_location": "L936",
+      "_origin": "ast",
+      "id": "src_data_content_switchlangpath",
+      "community": 24,
+      "norm_label": "switchlangpath"
+    },
+    {
+      "label": "Segment",
+      "file_type": "code",
+      "source_file": "src/data/problemSolutions.ts",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "src_data_problemsolutions_segment",
+      "community": 28,
+      "norm_label": "segment"
+    },
+    {
+      "label": "ProblemSolution",
+      "file_type": "code",
+      "source_file": "src/data/problemSolutions.ts",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "src_data_problemsolutions_problemsolution",
+      "community": 27,
+      "norm_label": "problemsolution"
+    },
+    {
+      "label": "getProblems",
+      "file_type": "code",
+      "source_file": "src/data/problemSolutions.ts",
+      "source_location": "L264",
+      "_origin": "ast",
+      "id": "src_data_problemsolutions_getproblems",
+      "community": 26,
+      "norm_label": "getproblems"
+    },
+    {
+      "label": "useReveal",
+      "file_type": "code",
+      "source_file": "src/hooks/useReveal.ts",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "src_hooks_usereveal_usereveal",
+      "community": 29,
+      "norm_label": "usereveal"
+    },
+    {
+      "label": "useSeo",
+      "file_type": "code",
+      "source_file": "src/hooks/useSeo.ts",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "src_hooks_useseo_useseo",
+      "community": 30,
+      "norm_label": "useseo"
+    },
+    {
+      "label": "cn",
+      "file_type": "code",
+      "source_file": "src/utils/cn.ts",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "src_utils_cn_cn",
+      "community": 31,
+      "norm_label": "cn"
+    }
+  ],
+  "links": [],
+  "hyperedges": []
+}
