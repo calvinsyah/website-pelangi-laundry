@@ -2,6 +2,7 @@
 import '../index.css';
 import { Header } from '../components/Header';
 import { Footer } from '../components/Footer';
+import { copy } from '../data/content';
 
 interface Props {
   lang: "id" | "en";
@@ -18,12 +19,12 @@ const { lang, title } = Astro.props;
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Pelangi Laundry — mitra laundry komersial B2B untuk hotel, restoran, dan spa di Surabaya sejak 2017."
+      content={copy[lang].heroSubtitle}
     />
-    <meta property="og:title" content="Pelangi Laundry | Laundry B2B Hospitality Surabaya" />
+    <meta property="og:title" content={title} />
     <meta
       property="og:description"
-      content="Mitra laundry terpercaya untuk hotel, restoran, dan spa. Berdiri sejak 2017 di Surabaya."
+      content={copy[lang].heroSubtitle}
     />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Pelangi Laundry" />
