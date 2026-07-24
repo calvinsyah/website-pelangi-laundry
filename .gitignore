@@ -20,3 +20,8 @@ npm-debug.log*
 
 # Cloudflare local state
 .wrangler/
+
+# Agent & Tool outputs
+graphify-out/
+.astro/
+.claude/

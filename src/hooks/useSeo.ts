@@ -1,5 +1,6 @@
 import type { Lang } from "../data/content";
 
-export function useSeo(lang: Lang) {
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
+export function useSeo(_lang: Lang) {
   // Handled by Astro Layout
 }

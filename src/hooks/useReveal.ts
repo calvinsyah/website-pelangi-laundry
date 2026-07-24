@@ -6,6 +6,8 @@ import { useEffect } from "react";
  * Re-runs on route change so newly mounted elements get observed.
  */
 export function useReveal() {
+  const pathname = typeof window !== "undefined" ? window.location.pathname : "";
+
   useEffect(() => {
     const els = document.querySelectorAll<HTMLElement>(
       ".reveal, .reveal-left, .reveal-right, .reveal-scale"
@@ -31,5 +33,5 @@ export function useReveal() {
 
     els.forEach((el) => io.observe(el));
     return () => io.disconnect();
-  }, [typeof window !== "undefined" ? window.location.pathname : ""]);
+  }, [pathname]);
 }
