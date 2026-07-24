@@ -33,7 +33,7 @@ export function WhyPelangi({ lang }: { lang: Lang }) {
                 className={cn(
                   "group relative flex items-center gap-4 rounded-2xl border p-4 text-left transition-all duration-300",
                   isActive
-                    ? "border-brand-300 bg-white shadow-lg shadow-brand-900/5"
+                    ? "border-brand-300 shadow-brand-900/5 bg-white shadow-lg"
                     : "border-slate-200 bg-white/60 hover:border-slate-300 hover:bg-white"
                 )}
               >
@@ -41,17 +41,15 @@ export function WhyPelangi({ lang }: { lang: Lang }) {
                   className={cn(
                     "flex h-11 w-11 shrink-0 items-center justify-center rounded-xl transition",
                     isActive
-                      ? "bg-gradient-to-br from-brand-500 to-brand-700 text-white"
-                      : "bg-slate-100 text-slate-500 group-hover:text-brand-600"
+                      ? "from-brand-500 to-brand-700 bg-gradient-to-br text-white"
+                      : "group-hover:text-brand-600 bg-slate-100 text-slate-500"
                   )}
                 >
                   <TabIcon className="h-5 w-5" />
                 </div>
                 <div className="flex-1">
                   <div className="flex items-center gap-2">
-                    <span className="text-[11px] font-bold text-slate-400">
-                      0{i + 1}
-                    </span>
+                    <span className="text-[11px] font-bold text-slate-400">0{i + 1}</span>
                     <span
                       className={cn(
                         "font-display text-base font-bold transition",
@@ -61,9 +59,7 @@ export function WhyPelangi({ lang }: { lang: Lang }) {
                       {tb.label}
                     </span>
                   </div>
-                  <p className="mt-0.5 line-clamp-1 text-xs text-slate-500">
-                    {tb.title}
-                  </p>
+                  <p className="mt-0.5 line-clamp-1 text-xs text-slate-500">{tb.title}</p>
                 </div>
                 <div
                   className={cn(
@@ -81,19 +77,17 @@ export function WhyPelangi({ lang }: { lang: Lang }) {
       <div className="lg:col-span-7">
         <div
           key={tab.id}
-          className="animate-fade-up relative overflow-hidden rounded-3xl border border-slate-200 bg-gradient-to-br from-white via-white to-brand-50/40 p-6 shadow-sm sm:p-8"
+          className="animate-fade-up to-brand-50/40 relative overflow-hidden rounded-3xl border border-slate-200 bg-gradient-to-br from-white via-white p-6 shadow-sm sm:p-8"
         >
-          <div className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-brand-200/30 blur-3xl" />
+          <div className="bg-brand-200/30 pointer-events-none absolute -top-10 -right-10 h-40 w-40 rounded-full blur-3xl" />
           <div className="relative">
-            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-500 to-brand-700 text-white shadow-lg shadow-brand-900/20">
+            <div className="from-brand-500 to-brand-700 shadow-brand-900/20 flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br text-white shadow-lg">
               <Icon className="h-7 w-7" />
             </div>
-            <h3 className="mt-5 font-display text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+            <h3 className="font-display mt-5 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
               {tab.title}
             </h3>
-            <p className="mt-3 max-w-xl text-base leading-relaxed text-slate-600">
-              {tab.desc}
-            </p>
+            <p className="mt-3 max-w-xl text-base leading-relaxed text-slate-600">{tab.desc}</p>
 
             <ul className="mt-6 grid gap-3 sm:grid-cols-2">
               {tab.points.map((p) => (
@@ -101,7 +95,7 @@ export function WhyPelangi({ lang }: { lang: Lang }) {
                   key={p}
                   className="flex items-start gap-2.5 rounded-xl border border-slate-100 bg-white/70 p-3"
                 >
-                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-brand-600" />
+                  <CheckCircle2 className="text-brand-600 mt-0.5 h-4 w-4 shrink-0" />
                   <span className="text-sm font-medium text-slate-700">{p}</span>
                 </li>
               ))}

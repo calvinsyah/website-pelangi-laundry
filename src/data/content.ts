@@ -10,10 +10,8 @@ export const company = {
   established: 2017,
   address: "Jl. Kertajaya II No. 8, Surabaya",
   city: "Surabaya",
-  mapsEmbed:
-    "https://www.google.com/maps?q=Jl.+Kertajaya+II+No.+8,+Surabaya&output=embed",
-  mapsLink:
-    "https://www.google.com/maps/search/?api=1&query=Jl.+Kertajaya+II+No.+8,+Surabaya",
+  mapsEmbed: "https://www.google.com/maps?q=Jl.+Kertajaya+II+No.+8,+Surabaya&output=embed",
+  mapsLink: "https://www.google.com/maps/search/?api=1&query=Jl.+Kertajaya+II+No.+8,+Surabaya",
   email: "info@pelangilaundry.id",
   phone: siteConfig.phoneDisplay,
   hours: {
@@ -138,7 +136,12 @@ export const services = [
     },
     workflow: {
       id: ["Pickup harian/berkala", "Proses noda & sanitasi", "Setrika rapi", "Pengiriman cepat"],
-      en: ["Daily/periodic pickup", "Stain treatment & sanitation", "Neat pressing", "Fast turnaround"],
+      en: [
+        "Daily/periodic pickup",
+        "Stain treatment & sanitation",
+        "Neat pressing",
+        "Fast turnaround",
+      ],
     },
   },
   {
@@ -240,17 +243,13 @@ export const copy = {
     clientsSubtitle:
       "Kami mendukung operasional laundry harian hotel, restoran, dan spa di Surabaya dan sekitarnya.",
     galleryTitle: "Galeri Operasional",
-    gallerySubtitle:
-      "Cuplikan fasilitas, proses, dan hasil kerja kami di lapangan.",
+    gallerySubtitle: "Cuplikan fasilitas, proses, dan hasil kerja kami di lapangan.",
     aboutTitle: "Tentang Pelangi Laundry",
-    aboutLead:
-      "CV. Pelangi Sepuluh Bersaudara — mitra laundry B2B berbasis Surabaya sejak 2017.",
+    aboutLead: "CV. Pelangi Sepuluh Bersaudara — mitra laundry B2B berbasis Surabaya sejak 2017.",
     visiLabel: "Visi",
-    visi:
-      "Menjadi pilihan utama dalam layanan laundry dengan memberikan kemudahan serta menghasilkan sumber daya manusia yang handal melalui penerapan manajemen modern.",
+    visi: "Menjadi pilihan utama dalam layanan laundry dengan memberikan kemudahan serta menghasilkan sumber daya manusia yang handal melalui penerapan manajemen modern.",
     misiLabel: "Misi",
-    misi:
-      "Memberikan jasa laundry yang profesional dengan pelayanan penuh perhatian, tulus, ramah, serta berorientasi pada kepuasan pelanggan, kesempurnaan, dan hubungan yang erat serta berkelanjutan.",
+    misi: "Memberikan jasa laundry yang profesional dengan pelayanan penuh perhatian, tulus, ramah, serta berorientasi pada kepuasan pelanggan, kesempurnaan, dan hubungan yang erat serta berkelanjutan.",
     misiPoints: [
       { id: "Perhatian penuh", en: "Full attention" },
       { id: "Pelayanan tulus & ramah", en: "Sincere & friendly service" },
@@ -268,8 +267,7 @@ export const copy = {
     legalCta: "Minta Dokumen Legalitas",
     legalDocumentCount: "dokumen tersedia",
     legalAvailable: "Tersedia",
-    legalProcessNote:
-      "Hubungi tim kami melalui WhatsApp untuk proses permintaan dokumen.",
+    legalProcessNote: "Hubungi tim kami melalui WhatsApp untuk proses permintaan dokumen.",
     aboutBody: [
       "Pelangi Laundry lahir dari komitmen untuk menyediakan layanan laundry komersial yang andal bagi industri hospitality. Beroperasi sebagai CV. Pelangi Sepuluh Bersaudara, kami fokus melayani hotel, restoran, dan spa — bukan segmen ritel.",
       "Dengan pengalaman bertahun-tahun di Surabaya, kami memahami tuntutan operasional klien B2B: volume stabil, higienitas konsisten, dan pengiriman yang tepat waktu agar operasional properti Anda tidak terganggu.",
@@ -517,8 +515,7 @@ export const copy = {
     ctaBannerTitle: "Siap menjadi mitra laundry properti Anda",
     ctaBannerSubtitle:
       "Diskusikan kapasitas, jadwal, dan proposal kerja sama — langsung via WhatsApp.",
-    footerTagline:
-      "Mitra laundry B2B untuk hotel, restoran, dan spa di Surabaya.",
+    footerTagline: "Mitra laundry B2B untuk hotel, restoran, dan spa di Surabaya.",
     footerRights: "Hak cipta dilindungi.",
     mockupBadge: "Mockup Desain v1",
     openItemsNote:
@@ -579,10 +576,8 @@ export const copy = {
       spa: "Spa Laundry",
     },
     serviceShort: {
-      hotel:
-        "Room linen, towels, staff uniforms, and table linen with dependable turnaround.",
-      restaurant:
-        "Kitchen uniforms, table linen, and aprons — clean, pressed, ready every shift.",
+      hotel: "Room linen, towels, staff uniforms, and table linen with dependable turnaround.",
+      restaurant: "Kitchen uniforms, table linen, and aprons — clean, pressed, ready every shift.",
       spa: "Premium towels & robes with delicate fabric care and high hygiene standards.",
     },
     serviceBenefits: {
@@ -611,14 +606,11 @@ export const copy = {
     galleryTitle: "Operations Gallery",
     gallerySubtitle: "A look at our facility, process, and on-the-ground results.",
     aboutTitle: "About Pelangi Laundry",
-    aboutLead:
-      "CV. Pelangi Sepuluh Bersaudara — a Surabaya-based B2B laundry partner since 2017.",
+    aboutLead: "CV. Pelangi Sepuluh Bersaudara — a Surabaya-based B2B laundry partner since 2017.",
     visiLabel: "Vision",
-    visi:
-      "To be the first choice in laundry services by delivering convenience and developing capable people through the application of modern management.",
+    visi: "To be the first choice in laundry services by delivering convenience and developing capable people through the application of modern management.",
     misiLabel: "Mission",
-    misi:
-      "To provide professional laundry services with attentive, sincere, and friendly care — oriented toward customer satisfaction, service excellence, and close, lasting relationships.",
+    misi: "To provide professional laundry services with attentive, sincere, and friendly care — oriented toward customer satisfaction, service excellence, and close, lasting relationships.",
     misiPoints: [
       { id: "Full attention", en: "Full attention" },
       { id: "Sincere & friendly service", en: "Sincere & friendly service" },
@@ -636,8 +628,7 @@ export const copy = {
     legalCta: "Request Legal Documents",
     legalDocumentCount: "documents available",
     legalAvailable: "Available",
-    legalProcessNote:
-      "Contact our team via WhatsApp to request the documents.",
+    legalProcessNote: "Contact our team via WhatsApp to request the documents.",
     aboutBody: [
       "Pelangi Laundry was built to deliver reliable commercial laundry for the hospitality industry. Operating as CV. Pelangi Sepuluh Bersaudara, we serve hotels, restaurants, and spas — not the retail segment.",
       "With years of experience in Surabaya, we understand B2B operational demands: stable volume, consistent hygiene, and punctual delivery so your property operations stay uninterrupted.",
@@ -885,8 +876,7 @@ export const copy = {
     ctaBannerTitle: "Ready to be your property's laundry partner",
     ctaBannerSubtitle:
       "Discuss capacity, schedules, and partnership proposals — directly via WhatsApp.",
-    footerTagline:
-      "B2B laundry partner for hotels, restaurants, and spas in Surabaya.",
+    footerTagline: "B2B laundry partner for hotels, restaurants, and spas in Surabaya.",
     footerRights: "All rights reserved.",
     mockupBadge: "Design Mockup v1",
     openItemsNote:

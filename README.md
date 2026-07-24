@@ -25,13 +25,13 @@ Sebelum menjalankan aplikasi, isi nilai lokal di `.env.local`. Semua variable `V
 
 ## Environment Variables
 
-| Variable | Contoh | Keterangan |
-|---|---|---|
-| `VITE_SITE_URL` | `https://pelangilaundry.dev` | Domain produksi tanpa trailing slash |
-| `VITE_WHATSAPP_NUMBER` | `6281234567890` | Nomor WA, hanya angka dan kode negara |
-| `VITE_BUSINESS_PHONE_DISPLAY` | `+62 812-3456-7890` | Format nomor yang tampil di website |
-| `VITE_ACTIVE_CLIENTS` | `40` | Jumlah klien aktif yang sudah diverifikasi |
-| `VITE_SHOW_MOCKUP_NOTICE` | `false` | Gunakan `false` untuk produksi |
+| Variable                      | Contoh                       | Keterangan                                 |
+| ----------------------------- | ---------------------------- | ------------------------------------------ |
+| `VITE_SITE_URL`               | `https://pelangilaundry.dev` | Domain produksi tanpa trailing slash       |
+| `VITE_WHATSAPP_NUMBER`        | `6281234567890`              | Nomor WA, hanya angka dan kode negara      |
+| `VITE_BUSINESS_PHONE_DISPLAY` | `+62 812-3456-7890`          | Format nomor yang tampil di website        |
+| `VITE_ACTIVE_CLIENTS`         | `40`                         | Jumlah klien aktif yang sudah diverifikasi |
+| `VITE_SHOW_MOCKUP_NOTICE`     | `false`                      | Gunakan `false` untuk produksi             |
 
 ## Deploy ke Cloudflare Pages
 
@@ -41,14 +41,14 @@ Sebelum menjalankan aplikasi, isi nilai lokal di `.env.local`. Semua variable `V
 4. Pilih **Pages** dan hubungkan repository GitHub.
 5. Gunakan konfigurasi build berikut:
 
-| Cloudflare setting | Nilai |
-|---|---|
-| Framework preset | `Vite` |
-| Production branch | `main` |
-| Build command | `npm run build` |
-| Build output directory | `dist` |
-| Root directory | `/` atau kosong |
-| Node version | `22` |
+| Cloudflare setting     | Nilai           |
+| ---------------------- | --------------- |
+| Framework preset       | `Vite`          |
+| Production branch      | `main`          |
+| Build command          | `npm run build` |
+| Build output directory | `dist`          |
+| Root directory         | `/` atau kosong |
+| Node version           | `22`            |
 
 6. Tambahkan seluruh variable dari bagian Environment Variables ke **Settings > Environment variables**.
 7. Jalankan deploy pertama.

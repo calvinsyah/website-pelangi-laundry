@@ -2,13 +2,7 @@ import { useReveal } from "../hooks/useReveal";
 import { useState } from "react";
 import { Building2, UtensilsCrossed, Sparkles, X } from "lucide-react";
 import { clients, gallery, copy, type Lang } from "../data/content";
-import {
-  Section,
-  SectionHeader,
-  PageHero,
-  ClientLogo,
-  CtaBanner,
-} from "../components/ui";
+import { Section, SectionHeader, PageHero, ClientLogo, CtaBanner } from "../components/ui";
 import { cn } from "../utils/cn";
 
 type Filter = "all" | "hotel" | "restaurant" | "spa";
@@ -30,8 +24,7 @@ export default function Clients({ lang }: { lang: Lang }) {
     { id: "spa", label: "Spa", icon: Sparkles },
   ];
 
-  const filtered =
-    filter === "all" ? clients : clients.filter((c) => c.segment === filter);
+  const filtered = filter === "all" ? clients : clients.filter((c) => c.segment === filter);
 
   const active = gallery.find((g) => g.id === lightbox);
 
@@ -98,7 +91,7 @@ export default function Clients({ lang }: { lang: Lang }) {
               key={g.id}
               type="button"
               onClick={() => setLightbox(g.id)}
-              className="group relative aspect-[4/3] overflow-hidden rounded-2xl focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"
+              className="group focus-visible:ring-brand-500 relative aspect-[4/3] overflow-hidden rounded-2xl focus:outline-none focus-visible:ring-2"
             >
               <img
                 src={g.src}
@@ -122,7 +115,7 @@ export default function Clients({ lang }: { lang: Lang }) {
         >
           <button
             type="button"
-            className="absolute right-4 top-4 rounded-full bg-white/10 p-2 text-white hover:bg-white/20"
+            className="absolute top-4 right-4 rounded-full bg-white/10 p-2 text-white hover:bg-white/20"
             onClick={() => setLightbox(null)}
             aria-label="Close"
           >

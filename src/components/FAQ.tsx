@@ -17,7 +17,7 @@ export function FAQ({ lang }: { lang: Lang }) {
             className={cn(
               "overflow-hidden rounded-2xl border transition",
               isOpen
-                ? "border-brand-200 bg-white shadow-md shadow-brand-900/5"
+                ? "border-brand-200 shadow-brand-900/5 bg-white shadow-md"
                 : "border-slate-200 bg-white hover:border-slate-300"
             )}
           >
@@ -31,44 +31,30 @@ export function FAQ({ lang }: { lang: Lang }) {
                 <span
                   className={cn(
                     "flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-xs font-bold transition",
-                    isOpen
-                      ? "bg-brand-600 text-white"
-                      : "bg-slate-100 text-slate-500"
+                    isOpen ? "bg-brand-600 text-white" : "bg-slate-100 text-slate-500"
                   )}
                 >
                   {String(i + 1).padStart(2, "0")}
                 </span>
-                <span className="font-display text-base font-bold text-slate-900">
-                  {f.q}
-                </span>
+                <span className="font-display text-base font-bold text-slate-900">{f.q}</span>
               </span>
               <span
                 className={cn(
                   "flex h-8 w-8 shrink-0 items-center justify-center rounded-full transition",
-                  isOpen
-                    ? "bg-brand-600 text-white rotate-180"
-                    : "bg-slate-100 text-slate-600"
+                  isOpen ? "bg-brand-600 rotate-180 text-white" : "bg-slate-100 text-slate-600"
                 )}
               >
-                {isOpen ? (
-                  <Minus className="h-4 w-4" />
-                ) : (
-                  <Plus className="h-4 w-4" />
-                )}
+                {isOpen ? <Minus className="h-4 w-4" /> : <Plus className="h-4 w-4" />}
               </span>
             </button>
             <div
               className={cn(
                 "grid transition-all duration-300 ease-out",
-                isOpen
-                  ? "grid-rows-[1fr] opacity-100"
-                  : "grid-rows-[0fr] opacity-0"
+                isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
               )}
             >
               <div className="overflow-hidden">
-                <p className="px-5 pb-5 pl-[68px] text-sm leading-relaxed text-slate-600">
-                  {f.a}
-                </p>
+                <p className="px-5 pb-5 pl-[68px] text-sm leading-relaxed text-slate-600">{f.a}</p>
               </div>
             </div>
           </div>

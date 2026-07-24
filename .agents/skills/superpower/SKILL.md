@@ -15,17 +15,18 @@ Superpowers is a complete software development methodology for coding agents. Yo
 
 ## Core Skills Reference
 
-| Skill | When it activates | What it does |
-|-------|-------------------|--------------|
-| **brainstorming** | Before writing code | Refines ideas and explores alternatives |
-| **writing-plans** | After design approval | Breaks work into 2-5 minute tasks |
-| **test-driven-development** | During implementation | Enforces write failing test -> fix -> refactor |
-| **systematic-debugging** | Fixing bugs | 4-phase root cause process |
-| **subagent-driven-development** | Executing plans | Uses subagents to implement tasks one by one |
+| Skill                           | When it activates     | What it does                                   |
+| ------------------------------- | --------------------- | ---------------------------------------------- |
+| **brainstorming**               | Before writing code   | Refines ideas and explores alternatives        |
+| **writing-plans**               | After design approval | Breaks work into 2-5 minute tasks              |
+| **test-driven-development**     | During implementation | Enforces write failing test -> fix -> refactor |
+| **systematic-debugging**        | Fixing bugs           | 4-phase root cause process                     |
+| **subagent-driven-development** | Executing plans       | Uses subagents to implement tasks one by one   |
 
 ## How to use
 
 Just tell me what you want to build or fix! For example:
+
 - "Mari kita buat fitur login" (triggers brainstorming)
 - "Tolong perbaiki bug di halaman contact" (triggers systematic-debugging)
 

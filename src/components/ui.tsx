@@ -33,14 +33,16 @@ export function SectionHeader({
   return (
     <div className={cn("mb-10 max-w-2xl", align === "center" && "mx-auto text-center")}>
       {eyebrow && (
-        <p className="mb-2 text-xs font-semibold uppercase tracking-[0.16em] text-brand-600">
+        <p className="text-brand-600 mb-2 text-xs font-semibold tracking-[0.16em] uppercase">
           {eyebrow}
         </p>
       )}
       <h2 className="font-display text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
         {title}
       </h2>
-      {subtitle && <p className="mt-3 text-base leading-relaxed text-slate-600 sm:text-lg">{subtitle}</p>}
+      {subtitle && (
+        <p className="mt-3 text-base leading-relaxed text-slate-600 sm:text-lg">{subtitle}</p>
+      )}
     </div>
   );
 }
@@ -62,8 +64,7 @@ export function WhatsAppButton({
 }) {
   const Icon = icon === "file" ? FileText : icon === "chat" ? MessageCircle : null;
   const styles = {
-    primary:
-      "bg-[#25D366] text-white shadow-md shadow-emerald-600/20 hover:bg-[#1ebe57]",
+    primary: "bg-[#25D366] text-white shadow-md shadow-emerald-600/20 hover:bg-[#1ebe57]",
     secondary: "bg-brand-600 text-white shadow-md shadow-brand-600/25 hover:bg-brand-700",
     outline:
       "border border-slate-300 bg-white text-slate-800 hover:border-slate-400 hover:bg-slate-50",
@@ -78,7 +79,8 @@ export function WhatsAppButton({
       className={cn(
         "group relative inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-semibold transition",
         styles,
-        glow && "shadow-[0_0_0_0_rgba(37,211,102,0.5)] hover:shadow-[0_8px_30px_-6px_rgba(37,211,102,0.55)]",
+        glow &&
+          "shadow-[0_0_0_0_rgba(37,211,102,0.5)] hover:shadow-[0_8px_30px_-6px_rgba(37,211,102,0.55)]",
         className
       )}
     >
@@ -104,7 +106,7 @@ export function TextLink({
     <a
       href={to}
       className={cn(
-        "group inline-flex items-center gap-1.5 font-medium text-brand-600 transition hover:text-brand-700",
+        "group text-brand-600 hover:text-brand-700 inline-flex items-center gap-1.5 font-medium transition",
         className
       )}
     >
@@ -126,12 +128,12 @@ export function PageHero({
   image?: string;
 }) {
   return (
-    <div className="relative overflow-hidden border-b border-slate-100 bg-gradient-to-br from-slate-50 via-white to-brand-50">
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-brand-100/60 via-transparent to-transparent" />
+    <div className="to-brand-50 relative overflow-hidden border-b border-slate-100 bg-gradient-to-br from-slate-50 via-white">
+      <div className="from-brand-100/60 pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] via-transparent to-transparent" />
       <div className="relative mx-auto grid max-w-6xl gap-8 px-4 py-14 sm:px-6 sm:py-20 lg:grid-cols-2 lg:items-center">
         <div className="animate-fade-up">
           {eyebrow && (
-            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.16em] text-brand-600">
+            <p className="text-brand-600 mb-3 text-xs font-semibold tracking-[0.16em] uppercase">
               {eyebrow}
             </p>
           )}
@@ -145,7 +147,7 @@ export function PageHero({
           )}
         </div>
         {image && (
-          <div className="animate-fade-up delay-100 relative aspect-[16/10] overflow-hidden rounded-2xl shadow-xl shadow-slate-900/10 ring-1 ring-slate-900/5">
+          <div className="animate-fade-up relative aspect-[16/10] overflow-hidden rounded-2xl shadow-xl ring-1 shadow-slate-900/10 ring-slate-900/5 delay-100">
             <img src={image} alt="" className="h-full w-full object-cover" loading="eager" />
             <div className="absolute inset-0 bg-gradient-to-t from-slate-900/20 to-transparent" />
           </div>
@@ -166,7 +168,7 @@ export function StatCard({
 }) {
   return (
     <div className="rounded-2xl border border-slate-200/80 bg-white p-5 shadow-sm shadow-slate-900/5">
-      <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-brand-50 text-brand-700">
+      <div className="bg-brand-50 text-brand-700 mb-3 flex h-10 w-10 items-center justify-center rounded-xl">
         {Icon ? <Icon className="h-5 w-5" /> : null}
       </div>
       <div className="font-display text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
@@ -194,19 +196,24 @@ export function CtaBanner({
 }) {
   return (
     <Section className="py-12 sm:py-16">
-      <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-brand-800 via-brand-700 to-slate-900 px-6 py-12 text-center shadow-xl shadow-brand-900/20 sm:px-12 sm:py-14">
-        <div className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-brand-400/20 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-20 -left-10 h-56 w-56 rounded-full bg-accent-400/10 blur-3xl" />
+      <div className="from-brand-800 via-brand-700 shadow-brand-900/20 relative overflow-hidden rounded-3xl bg-gradient-to-br to-slate-900 px-6 py-12 text-center shadow-xl sm:px-12 sm:py-14">
+        <div className="bg-brand-400/20 pointer-events-none absolute -top-16 -right-16 h-56 w-56 rounded-full blur-3xl" />
+        <div className="bg-accent-400/10 pointer-events-none absolute -bottom-20 -left-10 h-56 w-56 rounded-full blur-3xl" />
         <div className="relative mx-auto max-w-2xl">
           <h2 className="font-display text-2xl font-bold tracking-tight text-white sm:text-3xl">
             {title}
           </h2>
-          <p className="mt-3 text-brand-100 sm:text-lg">{subtitle}</p>
+          <p className="text-brand-100 mt-3 sm:text-lg">{subtitle}</p>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <WhatsAppButton message={inquiryMsg} variant="primary">
               {inquiryLabel}
             </WhatsAppButton>
-            <WhatsAppButton message={proposalMsg} variant="outline" icon="file" className="border-white/30 bg-white/10 text-white hover:bg-white/20 hover:border-white/40">
+            <WhatsAppButton
+              message={proposalMsg}
+              variant="outline"
+              icon="file"
+              className="border-white/30 bg-white/10 text-white hover:border-white/40 hover:bg-white/20"
+            >
               {proposalLabel}
             </WhatsAppButton>
           </div>

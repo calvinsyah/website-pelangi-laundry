@@ -9,7 +9,7 @@ import { siteConfig } from "../config/site";
 function Logo({ className }: { className?: string }) {
   return (
     <div className={cn("flex items-center gap-2.5", className)}>
-      <div className="relative flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-brand-500 via-brand-600 to-brand-800 shadow-md shadow-brand-600/25">
+      <div className="from-brand-500 via-brand-600 to-brand-800 shadow-brand-600/25 relative flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br shadow-md">
         <svg viewBox="0 0 32 32" className="h-6 w-6 text-white" fill="none" aria-hidden>
           <path
             d="M8 18c0-4 3-8 8-8s8 4 8 8"
@@ -17,12 +17,7 @@ function Logo({ className }: { className?: string }) {
             strokeWidth="2.2"
             strokeLinecap="round"
           />
-          <path
-            d="M6 20h20"
-            stroke="currentColor"
-            strokeWidth="2.2"
-            strokeLinecap="round"
-          />
+          <path d="M6 20h20" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
           <circle cx="12" cy="12" r="1.5" fill="#fbbf24" />
           <circle cx="16" cy="9.5" r="1.5" fill="#38bdf8" />
           <circle cx="20" cy="12" r="1.5" fill="#a78bfa" />
@@ -32,7 +27,7 @@ function Logo({ className }: { className?: string }) {
         <div className="font-display text-[15px] font-bold tracking-tight text-slate-900">
           Pelangi Laundry
         </div>
-        <div className="text-[10px] font-medium uppercase tracking-[0.14em] text-brand-600">
+        <div className="text-brand-600 text-[10px] font-medium tracking-[0.14em] uppercase">
           B2B Hospitality
         </div>
       </div>
@@ -40,7 +35,15 @@ function Logo({ className }: { className?: string }) {
   );
 }
 
-export function Layout({ lang, currentPath, children }: { lang: Lang, currentPath: string, children: ReactNode }) {
+export function Layout({
+  lang,
+  currentPath,
+  children,
+}: {
+  lang: Lang;
+  currentPath: string;
+  children: ReactNode;
+}) {
   const t = copy[lang];
   useSeo(lang);
   useReveal();
@@ -79,7 +82,7 @@ export function Layout({ lang, currentPath, children }: { lang: Lang, currentPat
     <div className="flex min-h-screen flex-col">
       {siteConfig.showMockupNotice && (
         <div className="bg-slate-900 px-4 py-1.5 text-center text-[11px] font-medium tracking-wide text-slate-300">
-          <span className="mr-2 inline-flex items-center rounded-full bg-accent-500/20 px-2 py-0.5 text-accent-400">
+          <span className="bg-accent-500/20 text-accent-400 mr-2 inline-flex items-center rounded-full px-2 py-0.5">
             {t.mockupBadge}
           </span>
           {t.openItemsNote}
@@ -89,7 +92,7 @@ export function Layout({ lang, currentPath, children }: { lang: Lang, currentPat
       {/* Scroll progress */}
       <div className="fixed inset-x-0 top-0 z-[60] h-0.5 bg-transparent">
         <div
-          className="h-full bg-gradient-to-r from-brand-400 via-brand-500 to-accent-400 transition-[width] duration-150 ease-out"
+          className="from-brand-400 via-brand-500 to-accent-400 h-full bg-gradient-to-r transition-[width] duration-150 ease-out"
           style={{ width: `${progress}%` }}
         />
       </div>
@@ -133,7 +136,9 @@ export function Layout({ lang, currentPath, children }: { lang: Lang, currentPat
                 href={lang === "id" ? currentPath : switchLangPath(currentPath, "id")}
                 className={cn(
                   "rounded-full px-2.5 py-1 transition-colors",
-                  lang === "id" ? "bg-white text-slate-900 shadow-sm" : "text-slate-500 hover:text-slate-800"
+                  lang === "id"
+                    ? "bg-white text-slate-900 shadow-sm"
+                    : "text-slate-500 hover:text-slate-800"
                 )}
                 hrefLang="id"
               >
@@ -143,7 +148,9 @@ export function Layout({ lang, currentPath, children }: { lang: Lang, currentPat
                 href={lang === "en" ? currentPath : switchTo}
                 className={cn(
                   "rounded-full px-2.5 py-1 transition-colors",
-                  lang === "en" ? "bg-white text-slate-900 shadow-sm" : "text-slate-500 hover:text-slate-800"
+                  lang === "en"
+                    ? "bg-white text-slate-900 shadow-sm"
+                    : "text-slate-500 hover:text-slate-800"
                 )}
                 hrefLang="en"
               >
@@ -175,7 +182,10 @@ export function Layout({ lang, currentPath, children }: { lang: Lang, currentPat
 
         {open && (
           <div className="border-t border-slate-100 bg-white lg:hidden">
-            <nav className="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-3 sm:px-6" aria-label="Mobile">
+            <nav
+              className="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-3 sm:px-6"
+              aria-label="Mobile"
+            >
               {links.map((l) => {
                 const isActive = l.end ? currentPath === l.to : currentPath.startsWith(l.to);
                 return (
@@ -205,18 +215,26 @@ export function Layout({ lang, currentPath, children }: { lang: Lang, currentPat
         )}
       </header>
 
-      <main className="flex-1">
-        {children}
-      </main>
+      <main className="flex-1">{children}</main>
 
       <footer className="border-t border-slate-200 bg-slate-950 text-slate-300">
         <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-1">
             <div className="mb-4 flex items-center gap-2.5">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-brand-400 to-brand-700">
+              <div className="from-brand-400 to-brand-700 flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br">
                 <svg viewBox="0 0 32 32" className="h-6 w-6 text-white" fill="none" aria-hidden>
-                  <path d="M8 18c0-4 3-8 8-8s8 4 8 8" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
-                  <path d="M6 20h20" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
+                  <path
+                    d="M8 18c0-4 3-8 8-8s8 4 8 8"
+                    stroke="currentColor"
+                    strokeWidth="2.2"
+                    strokeLinecap="round"
+                  />
+                  <path
+                    d="M6 20h20"
+                    stroke="currentColor"
+                    strokeWidth="2.2"
+                    strokeLinecap="round"
+                  />
                   <circle cx="12" cy="12" r="1.5" fill="#fbbf24" />
                   <circle cx="16" cy="9.5" r="1.5" fill="#38bdf8" />
                   <circle cx="20" cy="12" r="1.5" fill="#a78bfa" />
@@ -231,7 +249,7 @@ export function Layout({ lang, currentPath, children }: { lang: Lang, currentPat
           </div>
 
           <div>
-            <h3 className="mb-3 text-xs font-semibold uppercase tracking-wider text-slate-500">
+            <h3 className="mb-3 text-xs font-semibold tracking-wider text-slate-500 uppercase">
               {lang === "id" ? "Navigasi" : "Navigate"}
             </h3>
             <ul className="space-y-2 text-sm">
@@ -246,7 +264,7 @@ export function Layout({ lang, currentPath, children }: { lang: Lang, currentPat
           </div>
 
           <div>
-            <h3 className="mb-3 text-xs font-semibold uppercase tracking-wider text-slate-500">
+            <h3 className="mb-3 text-xs font-semibold tracking-wider text-slate-500 uppercase">
               {lang === "id" ? "Layanan" : "Services"}
             </h3>
             <ul className="space-y-2 text-sm">
@@ -269,7 +287,7 @@ export function Layout({ lang, currentPath, children }: { lang: Lang, currentPat
           </div>
 
           <div className="space-y-3 text-sm">
-            <h3 className="mb-3 text-xs font-semibold uppercase tracking-wider text-slate-500">
+            <h3 className="mb-3 text-xs font-semibold tracking-wider text-slate-500 uppercase">
               {t.nav.contact}
             </h3>
             <a
@@ -278,19 +296,25 @@ export function Layout({ lang, currentPath, children }: { lang: Lang, currentPat
               rel="noopener noreferrer"
               className="flex items-start gap-2 transition hover:text-white"
             >
-              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-400" />
+              <MapPin className="text-brand-400 mt-0.5 h-4 w-4 shrink-0" />
               <span>{company.address}</span>
             </a>
-            <a href={`tel:${company.phone.replace(/\s/g, "")}`} className="flex items-center gap-2 transition hover:text-white">
-              <Phone className="h-4 w-4 shrink-0 text-brand-400" />
+            <a
+              href={`tel:${company.phone.replace(/\s/g, "")}`}
+              className="flex items-center gap-2 transition hover:text-white"
+            >
+              <Phone className="text-brand-400 h-4 w-4 shrink-0" />
               {company.phone}
             </a>
-            <a href={`mailto:${company.email}`} className="flex items-center gap-2 transition hover:text-white">
-              <Mail className="h-4 w-4 shrink-0 text-brand-400" />
+            <a
+              href={`mailto:${company.email}`}
+              className="flex items-center gap-2 transition hover:text-white"
+            >
+              <Mail className="text-brand-400 h-4 w-4 shrink-0" />
               {company.email}
             </a>
             <div className="flex items-start gap-2">
-              <Clock className="mt-0.5 h-4 w-4 shrink-0 text-brand-400" />
+              <Clock className="text-brand-400 mt-0.5 h-4 w-4 shrink-0" />
               <span>{company.hours[lang]}</span>
             </div>
           </div>
@@ -311,7 +335,7 @@ export function Layout({ lang, currentPath, children }: { lang: Lang, currentPat
         href={waLink(t.waMessages.general)}
         target="_blank"
         rel="noopener noreferrer"
-        className="fixed bottom-5 right-5 z-40 inline-flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg shadow-emerald-700/30 transition hover:scale-105 hover:bg-[#1ebe57] focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
+        className="fixed right-5 bottom-5 z-40 inline-flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg shadow-emerald-700/30 transition hover:scale-105 hover:bg-[#1ebe57] focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
         aria-label={t.ctaWhatsapp}
       >
         <MessageCircle className="h-7 w-7" />

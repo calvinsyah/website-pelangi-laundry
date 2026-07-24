@@ -26,13 +26,11 @@ export default function About({ lang }: { lang: Lang }) {
       <Section>
         <div className="grid gap-10 lg:grid-cols-5 lg:gap-14">
           <div className="lg:col-span-3">
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-brand-600">
+            <p className="text-brand-600 text-xs font-semibold tracking-[0.16em] uppercase">
               {company.legalName}
             </p>
-            <h2 className="mt-2 font-display text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-              {lang === "id"
-                ? "Sejarah & Fokus Bisnis"
-                : "History & Business Focus"}
+            <h2 className="font-display mt-2 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+              {lang === "id" ? "Sejarah & Fokus Bisnis" : "History & Business Focus"}
             </h2>
             <div className="mt-6 space-y-4 text-base leading-relaxed text-slate-600">
               {t.aboutBody.map((p) => (
@@ -48,7 +46,9 @@ export default function About({ lang }: { lang: Lang }) {
               </h3>
               <dl className="space-y-4 text-sm">
                 <div className="flex justify-between gap-4 border-b border-slate-100 pb-3">
-                  <dt className="text-slate-500">{lang === "id" ? "Badan hukum" : "Legal entity"}</dt>
+                  <dt className="text-slate-500">
+                    {lang === "id" ? "Badan hukum" : "Legal entity"}
+                  </dt>
                   <dd className="text-right font-semibold text-slate-800">CV</dd>
                 </div>
                 <div className="flex justify-between gap-4 border-b border-slate-100 pb-3">
@@ -107,10 +107,7 @@ export default function About({ lang }: { lang: Lang }) {
       </Section>
 
       <Section>
-        <SectionHeader
-          eyebrow={lang === "id" ? "Keunggulan" : "Strengths"}
-          title={t.valuesTitle}
-        />
+        <SectionHeader eyebrow={lang === "id" ? "Keunggulan" : "Strengths"} title={t.valuesTitle} />
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {t.values.map((v, i) => {
             const Icon = valueIcons[i] ?? ShieldCheck;
@@ -121,13 +118,13 @@ export default function About({ lang }: { lang: Lang }) {
                 className={
                   "reveal group relative flex gap-4 rounded-2xl border p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg hover:shadow-slate-900/5 " +
                   (isSignature
-                    ? "border-brand-200 bg-gradient-to-br from-white to-brand-50/50"
+                    ? "border-brand-200 to-brand-50/50 bg-gradient-to-br from-white"
                     : "border-slate-200/80 bg-white")
                 }
                 style={{ transitionDelay: `${i * 60}ms` }}
               >
                 {isSignature && (
-                  <span className="absolute right-3 top-3 rounded-full bg-accent-400 px-2 py-0.5 text-[9px] font-black uppercase tracking-wider text-slate-900">
+                  <span className="bg-accent-400 absolute top-3 right-3 rounded-full px-2 py-0.5 text-[9px] font-black tracking-wider text-slate-900 uppercase">
                     Signature
                   </span>
                 )}
@@ -135,19 +132,15 @@ export default function About({ lang }: { lang: Lang }) {
                   className={
                     "flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl text-white shadow-md " +
                     (isSignature
-                      ? "bg-gradient-to-br from-brand-600 to-slate-900 shadow-brand-900/25"
-                      : "bg-gradient-to-br from-brand-500 to-brand-700 shadow-brand-900/20")
+                      ? "from-brand-600 shadow-brand-900/25 bg-gradient-to-br to-slate-900"
+                      : "from-brand-500 to-brand-700 shadow-brand-900/20 bg-gradient-to-br")
                   }
                 >
                   <Icon className="h-6 w-6" />
                 </div>
                 <div>
-                  <h3 className="font-display text-base font-bold text-slate-900">
-                    {v.title}
-                  </h3>
-                  <p className="mt-1.5 text-sm leading-relaxed text-slate-600">
-                    {v.desc}
-                  </p>
+                  <h3 className="font-display text-base font-bold text-slate-900">{v.title}</h3>
+                  <p className="mt-1.5 text-sm leading-relaxed text-slate-600">{v.desc}</p>
                 </div>
               </div>
             );
@@ -182,7 +175,7 @@ export default function About({ lang }: { lang: Lang }) {
           eyebrow={lang === "id" ? "Perjalanan" : "Journey"}
           title={lang === "id" ? "Jejak Operasional" : "Operational Timeline"}
         />
-        <ol className="relative space-y-0 border-l-2 border-brand-100 ml-3 sm:ml-4">
+        <ol className="border-brand-100 relative ml-3 space-y-0 border-l-2 sm:ml-4">
           {[
             {
               year: "2017",
@@ -210,11 +203,11 @@ export default function About({ lang }: { lang: Lang }) {
             },
           ].map((item) => (
             <li key={item.year} className="relative pb-10 pl-8 last:pb-0">
-              <span className="absolute -left-[9px] top-1 h-4 w-4 rounded-full border-2 border-brand-500 bg-white" />
-              <span className="text-xs font-bold uppercase tracking-wider text-brand-600">
+              <span className="border-brand-500 absolute top-1 -left-[9px] h-4 w-4 rounded-full border-2 bg-white" />
+              <span className="text-brand-600 text-xs font-bold tracking-wider uppercase">
                 {item.year}
               </span>
-              <h3 className="mt-1 font-display text-lg font-bold text-slate-900">{item.title}</h3>
+              <h3 className="font-display mt-1 text-lg font-bold text-slate-900">{item.title}</h3>
               <p className="mt-1 text-sm text-slate-600">{item.desc}</p>
             </li>
           ))}

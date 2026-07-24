@@ -1,19 +1,7 @@
 import { useReveal } from "../hooks/useReveal";
-import {
-  Building2,
-  UtensilsCrossed,
-  Sparkles,
-  CheckCircle2,
-  ArrowRight,
-} from "lucide-react";
+import { Building2, UtensilsCrossed, Sparkles, CheckCircle2, ArrowRight } from "lucide-react";
 import { services, copy, type Lang } from "../data/content";
-import {
-  Section,
-  SectionHeader,
-  PageHero,
-  WhatsAppButton,
-  CtaBanner,
-} from "../components/ui";
+import { Section, SectionHeader, PageHero, WhatsAppButton, CtaBanner } from "../components/ui";
 
 const icons = {
   hotel: Building2,
@@ -46,10 +34,8 @@ export default function Services({ lang }: { lang: Lang }) {
             const Icon = icons[svc.id as keyof typeof icons];
             const name = t.serviceNames[svc.id as keyof typeof t.serviceNames];
             const short = t.serviceShort[svc.id as keyof typeof t.serviceShort];
-            const benefits =
-              t.serviceBenefits[svc.id as keyof typeof t.serviceBenefits];
-            const msg =
-              t.waMessages[waKey[svc.id as keyof typeof waKey]];
+            const benefits = t.serviceBenefits[svc.id as keyof typeof t.serviceBenefits];
+            const msg = t.waMessages[waKey[svc.id as keyof typeof waKey]];
             const reverse = idx % 2 === 1;
 
             return (
@@ -73,7 +59,7 @@ export default function Services({ lang }: { lang: Lang }) {
                   </div>
 
                   <div className="p-6 sm:p-8 lg:p-10">
-                    <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-50 text-brand-700">
+                    <div className="bg-brand-50 text-brand-700 mb-4 inline-flex h-12 w-12 items-center justify-center rounded-2xl">
                       <Icon className="h-6 w-6" />
                     </div>
                     <h2 className="font-display text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
@@ -83,26 +69,29 @@ export default function Services({ lang }: { lang: Lang }) {
 
                     <div className="mt-8 grid gap-8 sm:grid-cols-2">
                       <div>
-                        <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-500">
+                        <h3 className="text-xs font-semibold tracking-wider text-slate-500 uppercase">
                           {t.itemsHandled}
                         </h3>
                         <ul className="mt-3 space-y-2">
                           {svc.items[lang].map((item) => (
-                            <li key={item} className="flex items-start gap-2 text-sm text-slate-700">
-                              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-brand-600" />
+                            <li
+                              key={item}
+                              className="flex items-start gap-2 text-sm text-slate-700"
+                            >
+                              <CheckCircle2 className="text-brand-600 mt-0.5 h-4 w-4 shrink-0" />
                               {item}
                             </li>
                           ))}
                         </ul>
                       </div>
                       <div>
-                        <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-500">
+                        <h3 className="text-xs font-semibold tracking-wider text-slate-500 uppercase">
                           {t.benefitsTitle}
                         </h3>
                         <ul className="mt-3 space-y-2">
                           {benefits.map((b) => (
                             <li key={b} className="flex items-start gap-2 text-sm text-slate-700">
-                              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent-500" />
+                              <CheckCircle2 className="text-accent-500 mt-0.5 h-4 w-4 shrink-0" />
                               {b}
                             </li>
                           ))}
@@ -111,14 +100,14 @@ export default function Services({ lang }: { lang: Lang }) {
                     </div>
 
                     <div className="mt-8">
-                      <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-500">
+                      <h3 className="text-xs font-semibold tracking-wider text-slate-500 uppercase">
                         {t.workflowTitle}
                       </h3>
                       <ol className="mt-4 flex flex-wrap items-center gap-2">
                         {svc.workflow[lang].map((step, i) => (
                           <li key={step} className="flex items-center gap-2">
                             <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-700">
-                              <span className="flex h-5 w-5 items-center justify-center rounded-full bg-brand-600 text-[10px] text-white">
+                              <span className="bg-brand-600 flex h-5 w-5 items-center justify-center rounded-full text-[10px] text-white">
                                 {i + 1}
                               </span>
                               {step}

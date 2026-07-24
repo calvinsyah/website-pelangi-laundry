@@ -7,7 +7,7 @@ import { siteConfig } from "../config/site";
 function Logo({ className }: { className?: string }) {
   return (
     <div className={cn("flex items-center gap-2.5", className)}>
-      <div className="relative flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-brand-500 via-brand-600 to-brand-800 shadow-md shadow-brand-600/25">
+      <div className="from-brand-500 via-brand-600 to-brand-800 shadow-brand-600/25 relative flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br shadow-md">
         <svg viewBox="0 0 32 32" className="h-6 w-6 text-white" fill="none" aria-hidden>
           <path
             d="M8 18c0-4 3-8 8-8s8 4 8 8"
@@ -15,12 +15,7 @@ function Logo({ className }: { className?: string }) {
             strokeWidth="2.2"
             strokeLinecap="round"
           />
-          <path
-            d="M6 20h20"
-            stroke="currentColor"
-            strokeWidth="2.2"
-            strokeLinecap="round"
-          />
+          <path d="M6 20h20" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
           <circle cx="12" cy="12" r="1.5" fill="#fbbf24" />
           <circle cx="16" cy="9.5" r="1.5" fill="#38bdf8" />
           <circle cx="20" cy="12" r="1.5" fill="#a78bfa" />
@@ -30,7 +25,7 @@ function Logo({ className }: { className?: string }) {
         <div className="font-display text-[15px] font-bold tracking-tight text-slate-900">
           Pelangi Laundry
         </div>
-        <div className="text-[10px] font-medium uppercase tracking-[0.14em] text-brand-600">
+        <div className="text-brand-600 text-[10px] font-medium tracking-[0.14em] uppercase">
           B2B Hospitality
         </div>
       </div>
@@ -38,7 +33,7 @@ function Logo({ className }: { className?: string }) {
   );
 }
 
-export function Header({ lang, currentPath }: { lang: Lang, currentPath: string }) {
+export function Header({ lang, currentPath }: { lang: Lang; currentPath: string }) {
   const t = copy[lang];
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -75,7 +70,7 @@ export function Header({ lang, currentPath }: { lang: Lang, currentPath: string 
     <>
       {siteConfig.showMockupNotice && (
         <div className="bg-slate-900 px-4 py-1.5 text-center text-[11px] font-medium tracking-wide text-slate-300">
-          <span className="mr-2 inline-flex items-center rounded-full bg-accent-500/20 px-2 py-0.5 text-accent-400">
+          <span className="bg-accent-500/20 text-accent-400 mr-2 inline-flex items-center rounded-full px-2 py-0.5">
             {t.mockupBadge}
           </span>
           {t.openItemsNote}
@@ -85,7 +80,7 @@ export function Header({ lang, currentPath }: { lang: Lang, currentPath: string 
       {/* Scroll progress */}
       <div className="fixed inset-x-0 top-0 z-[60] h-0.5 bg-transparent">
         <div
-          className="h-full bg-gradient-to-r from-brand-400 via-brand-500 to-accent-400 transition-[width] duration-150 ease-out"
+          className="from-brand-400 via-brand-500 to-accent-400 h-full bg-gradient-to-r transition-[width] duration-150 ease-out"
           style={{ width: `${progress}%` }}
         />
       </div>
@@ -129,7 +124,9 @@ export function Header({ lang, currentPath }: { lang: Lang, currentPath: string 
                 href={lang === "id" ? currentPath : switchLangPath(currentPath, "id")}
                 className={cn(
                   "rounded-full px-2.5 py-1 transition-colors",
-                  lang === "id" ? "bg-white text-slate-900 shadow-sm" : "text-slate-500 hover:text-slate-800"
+                  lang === "id"
+                    ? "bg-white text-slate-900 shadow-sm"
+                    : "text-slate-500 hover:text-slate-800"
                 )}
                 hrefLang="id"
               >
@@ -139,7 +136,9 @@ export function Header({ lang, currentPath }: { lang: Lang, currentPath: string 
                 href={lang === "en" ? currentPath : switchTo}
                 className={cn(
                   "rounded-full px-2.5 py-1 transition-colors",
-                  lang === "en" ? "bg-white text-slate-900 shadow-sm" : "text-slate-500 hover:text-slate-800"
+                  lang === "en"
+                    ? "bg-white text-slate-900 shadow-sm"
+                    : "text-slate-500 hover:text-slate-800"
                 )}
                 hrefLang="en"
               >
@@ -171,7 +170,10 @@ export function Header({ lang, currentPath }: { lang: Lang, currentPath: string 
 
         {open && (
           <div className="border-t border-slate-100 bg-white lg:hidden">
-            <nav className="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-3 sm:px-6" aria-label="Mobile">
+            <nav
+              className="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-3 sm:px-6"
+              aria-label="Mobile"
+            >
               {links.map((l) => {
                 const isActive = l.end ? currentPath === l.to : currentPath.startsWith(l.to);
                 return (

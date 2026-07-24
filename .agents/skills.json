@@ -1,5 +1,3 @@
 {
-  "entries": [
-    { "path": ".agents/skills/superpowers/skills" }
-  ]
+  "entries": [{ "path": ".agents/skills/superpowers/skills" }]
 }

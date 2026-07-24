@@ -31,5 +31,5 @@ export function useReveal() {
 
     els.forEach((el) => io.observe(el));
     return () => io.disconnect();
-  }, [typeof window !== 'undefined' ? window.location.pathname : '']);
+  }, [typeof window !== "undefined" ? window.location.pathname : ""]);
 }

@@ -8,15 +8,15 @@ export function CompareTable({ lang }: { lang: Lang }) {
     <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
       <div className="grid grid-cols-3 bg-slate-50">
         <div className="p-4 sm:p-5">
-          <span className="text-xs font-semibold uppercase tracking-wider text-slate-500">
+          <span className="text-xs font-semibold tracking-wider text-slate-500 uppercase">
             {lang === "id" ? "Aspek" : "Aspect"}
           </span>
         </div>
-        <div className="border-l border-slate-200 bg-gradient-to-br from-brand-50 to-white p-4 text-center sm:p-5">
-          <div className="font-display text-base font-extrabold text-brand-700">
+        <div className="from-brand-50 border-l border-slate-200 bg-gradient-to-br to-white p-4 text-center sm:p-5">
+          <div className="font-display text-brand-700 text-base font-extrabold">
             Pelangi Laundry
           </div>
-          <div className="mt-0.5 text-[11px] font-medium text-brand-600">
+          <div className="text-brand-600 mt-0.5 text-[11px] font-medium">
             {lang === "id" ? "Rekomendasi" : "Recommended"}
           </div>
         </div>
@@ -35,14 +35,10 @@ export function CompareTable({ lang }: { lang: Lang }) {
             i % 2 === 1 && "bg-slate-50/30"
           )}
         >
-          <div className="p-4 text-sm font-semibold text-slate-700 sm:p-5">
-            {row.label}
-          </div>
-          <div className="flex items-center justify-center gap-2 border-l border-slate-100 bg-brand-50/30 p-4 text-center sm:p-5">
-            <Check className="h-4 w-4 shrink-0 text-brand-600" />
-            <span className="text-sm font-medium text-slate-800">
-              {row.pelangi}
-            </span>
+          <div className="p-4 text-sm font-semibold text-slate-700 sm:p-5">{row.label}</div>
+          <div className="bg-brand-50/30 flex items-center justify-center gap-2 border-l border-slate-100 p-4 text-center sm:p-5">
+            <Check className="text-brand-600 h-4 w-4 shrink-0" />
+            <span className="text-sm font-medium text-slate-800">{row.pelangi}</span>
           </div>
           <div className="flex items-center justify-center gap-2 border-l border-slate-100 p-4 text-center sm:p-5">
             <X className="h-4 w-4 shrink-0 text-slate-300" />

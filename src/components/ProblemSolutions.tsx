@@ -8,11 +8,7 @@ import {
   UtensilsCrossed,
 } from "lucide-react";
 import { copy, type Lang } from "../data/content";
-import {
-  getProblems,
-  problemSegments,
-  type Segment,
-} from "../data/problemSolutions";
+import { getProblems, problemSegments, type Segment } from "../data/problemSolutions";
 import { WhatsAppButton } from "./ui";
 import { cn } from "../utils/cn";
 
@@ -29,14 +25,14 @@ export function ProblemSolutions({ lang }: { lang: Lang }) {
 
   return (
     <div className="relative overflow-hidden rounded-[2rem] bg-slate-950 text-white shadow-2xl shadow-slate-900/15">
-      <div className="pointer-events-none absolute inset-0 bg-grid-dark opacity-40" />
-      <div className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-brand-500/20 blur-3xl" />
-      <div className="pointer-events-none absolute -bottom-32 -left-16 h-80 w-80 rounded-full bg-accent-500/10 blur-3xl" />
+      <div className="bg-grid-dark pointer-events-none absolute inset-0 opacity-40" />
+      <div className="bg-brand-500/20 pointer-events-none absolute -top-24 -right-24 h-80 w-80 rounded-full blur-3xl" />
+      <div className="bg-accent-500/10 pointer-events-none absolute -bottom-32 -left-16 h-80 w-80 rounded-full blur-3xl" />
 
       <div className="relative p-5 sm:p-8 lg:p-10">
         <div className="flex flex-col justify-between gap-6 border-b border-white/10 pb-8 lg:flex-row lg:items-end">
           <div className="max-w-xl">
-            <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-red-300/20 bg-red-400/10 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-red-200">
+            <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-red-300/20 bg-red-400/10 px-3 py-1 text-[11px] font-bold tracking-[0.14em] text-red-200 uppercase">
               <AlertTriangle className="h-3.5 w-3.5" />
               {t.problemLabel}
             </div>
@@ -76,43 +72,39 @@ export function ProblemSolutions({ lang }: { lang: Lang }) {
           {problems.map((item) => (
             <article
               key={item.id}
-              className="group grid gap-5 rounded-2xl border border-white/10 bg-white/[0.06] p-5 transition hover:border-brand-300/40 hover:bg-white/[0.1] lg:grid-cols-[0.95fr_1.05fr_0.75fr] lg:items-center lg:gap-8"
+              className="group hover:border-brand-300/40 grid gap-5 rounded-2xl border border-white/10 bg-white/[0.06] p-5 transition hover:bg-white/[0.1] lg:grid-cols-[0.95fr_1.05fr_0.75fr] lg:items-center lg:gap-8"
             >
               <div className="flex gap-4">
                 <span className="font-display text-lg font-extrabold text-red-300/80">
                   {item.index}
                 </span>
                 <div>
-                  <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-red-200/70">
+                  <p className="text-[10px] font-bold tracking-[0.14em] text-red-200/70 uppercase">
                     {t.problemWord}
                   </p>
-                  <h4 className="mt-1 font-display text-base font-bold leading-snug text-white sm:text-lg">
+                  <h4 className="font-display mt-1 text-base leading-snug font-bold text-white sm:text-lg">
                     {item.problem[lang]}
                   </h4>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-400">
-                    {item.impact[lang]}
-                  </p>
+                  <p className="mt-2 text-sm leading-relaxed text-slate-400">{item.impact[lang]}</p>
                 </div>
               </div>
 
-              <div className="relative border-l border-brand-300/30 pl-5 lg:pl-6">
-                <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-brand-300">
+              <div className="border-brand-300/30 relative border-l pl-5 lg:pl-6">
+                <p className="text-brand-300 text-[10px] font-bold tracking-[0.14em] uppercase">
                   {t.solutionWord}
                 </p>
-                <h4 className="mt-1 flex items-center gap-2 font-display text-base font-bold text-white sm:text-lg">
-                  <CheckCircle2 className="h-4 w-4 shrink-0 text-brand-300" />
+                <h4 className="font-display mt-1 flex items-center gap-2 text-base font-bold text-white sm:text-lg">
+                  <CheckCircle2 className="text-brand-300 h-4 w-4 shrink-0" />
                   {item.solutionTitle[lang]}
                 </h4>
-                <p className="mt-2 text-sm leading-relaxed text-slate-300">
-                  {item.solution[lang]}
-                </p>
+                <p className="mt-2 text-sm leading-relaxed text-slate-300">{item.solution[lang]}</p>
               </div>
 
-              <div className="rounded-xl border border-accent-300/15 bg-accent-300/10 p-4">
-                <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-accent-300">
+              <div className="border-accent-300/15 bg-accent-300/10 rounded-xl border p-4">
+                <p className="text-accent-300 text-[10px] font-bold tracking-[0.14em] uppercase">
                   {t.outcomeWord}
                 </p>
-                <p className="mt-1.5 font-display text-sm font-bold leading-snug text-accent-50">
+                <p className="font-display text-accent-50 mt-1.5 text-sm leading-snug font-bold">
                   {item.outcome[lang]}
                 </p>
               </div>
@@ -121,9 +113,7 @@ export function ProblemSolutions({ lang }: { lang: Lang }) {
         </div>
 
         <div className="mt-8 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 sm:flex-row sm:items-center">
-          <p className="max-w-lg text-sm text-slate-400">
-            {t.problemClosing}
-          </p>
+          <p className="max-w-lg text-sm text-slate-400">{t.problemClosing}</p>
           <WhatsAppButton
             message={t.waMessages.general}
             variant="primary"
