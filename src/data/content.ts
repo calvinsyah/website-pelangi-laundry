@@ -1,25 +1,23 @@
 import { siteConfig } from "../config/site";
+import { businessInfo } from "../lib/business-info";
 
 export type Lang = "id" | "en";
 
 export const WHATSAPP_NUMBER = siteConfig.whatsappNumber;
 
 export const company = {
-  name: "Pelangi Laundry",
-  legalName: "CV. Pelangi Sepuluh Bersaudara",
-  established: 2017,
-  address: "Jl. Kertajaya II No. 8, Surabaya",
-  city: "Surabaya",
-  mapsEmbed: "https://www.google.com/maps?q=Jl.+Kertajaya+II+No.+8,+Surabaya&output=embed",
-  mapsLink: "https://www.google.com/maps/search/?api=1&query=Jl.+Kertajaya+II+No.+8,+Surabaya",
-  email: "info@pelangilaundry.id",
-  phone: siteConfig.phoneDisplay,
-  hours: {
-    id: "Senin – Sabtu, 07.00 – 18.00 WIB",
-    en: "Monday – Saturday, 07:00 – 18:00 WIB",
-  },
+  name: businessInfo.name,
+  legalName: businessInfo.legalName,
+  established: businessInfo.established,
+  address: businessInfo.address,
+  city: businessInfo.city,
+  mapsEmbed: businessInfo.mapsEmbed,
+  mapsLink: businessInfo.mapsLink,
+  email: businessInfo.email,
+  phone: businessInfo.phone,
+  hours: businessInfo.hours,
   activeClients: siteConfig.activeClients,
-  experienceYears: new Date().getFullYear() - 2017,
+  experienceYears: new Date().getFullYear() - businessInfo.established,
 };
 
 export const clients = [
